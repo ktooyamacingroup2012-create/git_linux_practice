@@ -1,0 +1,3 @@
+name: Kazuki Toyama
+favorite_language: Java
+goal: GithubでPRを作れるようになる
